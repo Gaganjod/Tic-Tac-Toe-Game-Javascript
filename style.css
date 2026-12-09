@@ -1,0 +1,103 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: aqua;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    padding-top: 1.5rem;
+    color: #191319;
+}
+
+.container {
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5vmin;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem beige;
+    font-size: 8vmin;
+    color: red;
+    background-color: white;
+    cursor: pointer;
+}
+
+.box:disabled {
+    cursor: not-allowed;
+    opacity: 1;
+}
+
+#reset-btn,
+#new-btn {
+    padding: 1rem 1.5rem;
+    font-size: 1.25rem;
+    background-color: #191319;
+    color: #fff;
+    border-radius: 1rem;
+    border: none;
+    cursor: pointer;
+}
+
+#reset-btn:hover,
+#new-btn:hover {
+    background-color: #393039;
+}
+
+#message {
+    color: white;
+    font-size: 8vmin;
+    font-weight: bold;
+}
+
+.msg-container {
+    min-height: 30vmin;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hide {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .game {
+        height: 85vmin;
+        width: 85vmin;
+    }
+
+    .box {
+        height: 26vmin;
+        width: 26vmin;
+        font-size: 12vmin;
+    }
+
+    #message {
+        font-size: 7vmin;
+    }
+}
